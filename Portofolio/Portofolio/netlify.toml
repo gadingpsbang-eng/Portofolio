@@ -1,0 +1,9 @@
+[build]
+  command = ""
+  publish = "."
+
+[dev]
+  port = 8888
+
+[build.environment]
+  NODE_VERSION = "18"
